@@ -1,0 +1,10 @@
+<svg width="1200" height="400" viewBox="0 0 1200 400" xmlns="http://www.w3.org/2000/svg">
+  <!-- ultra padded transparent version for dark UI -->
+  <g transform="translate(120,60) scale(0.78)" style="font-family: 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', 'NanumGothic', sans-serif;">
+    <text x="80"  y="220" font-size="180" font-weight="900" fill="#FF3B30">막</text>
+    <text x="300" y="245" font-size="190" font-weight="900" fill="#0A84FF">하</text>
+    <text x="520" y="220" font-size="180" font-weight="900" fill="#FFD60A">자</text>
+    <text x="640" y="150" font-size="48"  font-weight="700" fill="#FFFFFF">마지막까지 하나 더하는 자</text>
+    <text x="640" y="260" font-size="36"  font-weight="600" fill="#E6E6E6">운동 기록 · 통계 · 파티 채팅</text>
+  </g>
+</svg>

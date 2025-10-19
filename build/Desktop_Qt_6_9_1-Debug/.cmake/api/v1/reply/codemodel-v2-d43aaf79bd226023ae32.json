@@ -1,0 +1,160 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-Debug-4d55b784206ee44e0afd.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.16"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11
+					]
+				}
+			],
+			"name" : "Debug",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "untitled2",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "pt_chat_server::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-pt_chat_server-Debug-a5e6b13d7a363402e428.json",
+					"name" : "pt_chat_server",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "pt_chat_server_autogen::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-pt_chat_server_autogen-Debug-deefffc662340bdf4b68.json",
+					"name" : "pt_chat_server_autogen",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "pt_chat_server_autogen_timestamp_deps::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-pt_chat_server_autogen_timestamp_deps-Debug-571b77788d1b00b3df19.json",
+					"name" : "pt_chat_server_autogen_timestamp_deps",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "pt_chat_server_ui::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-pt_chat_server_ui-Debug-580134e760caba3ad375.json",
+					"name" : "pt_chat_server_ui",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "pt_chat_server_ui_autogen::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-pt_chat_server_ui_autogen-Debug-5b23bd2765d8f2094b68.json",
+					"name" : "pt_chat_server_ui_autogen",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "pt_chat_server_ui_autogen_timestamp_deps::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-pt_chat_server_ui_autogen_timestamp_deps-Debug-c0247318cc1c26c4321c.json",
+					"name" : "pt_chat_server_ui_autogen_timestamp_deps",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ptlogin::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ptlogin-Debug-e6071d6869f17ef1c10d.json",
+					"name" : "ptlogin",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ptlogin_autogen::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ptlogin_autogen-Debug-1164c0e4aa2c527aae8d.json",
+					"name" : "ptlogin_autogen",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ptlogin_autogen_timestamp_deps::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ptlogin_autogen_timestamp_deps-Debug-bd1fa43911b989c09e4e.json",
+					"name" : "ptlogin_autogen_timestamp_deps",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "untitled2::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-untitled2-Debug-2759ffc0039ccf18487b.json",
+					"name" : "untitled2",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "untitled2_autogen::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-untitled2_autogen-Debug-5c2e6a787818f22753a2.json",
+					"name" : "untitled2_autogen",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "untitled2_autogen_timestamp_deps::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-untitled2_autogen_timestamp_deps-Debug-13b21d3de60124fdf624.json",
+					"name" : "untitled2_autogen_timestamp_deps",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/home/aiot116/untitled2/build/Desktop_Qt_6_9_1-Debug",
+		"source" : "/home/aiot116/untitled2"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 7
+	}
+}

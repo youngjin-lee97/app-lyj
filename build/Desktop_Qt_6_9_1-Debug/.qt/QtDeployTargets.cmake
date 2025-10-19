@@ -1,0 +1,8 @@
+set(__QT_DEPLOY_TARGET_untitled2_FILE /home/aiot116/untitled2/build/Desktop_Qt_6_9_1-Debug/untitled2)
+set(__QT_DEPLOY_TARGET_untitled2_TYPE EXECUTABLE)
+set(__QT_DEPLOY_TARGET_ptlogin_FILE /home/aiot116/untitled2/build/Desktop_Qt_6_9_1-Debug/ptlogin)
+set(__QT_DEPLOY_TARGET_ptlogin_TYPE EXECUTABLE)
+set(__QT_DEPLOY_TARGET_pt_chat_server_FILE /home/aiot116/untitled2/build/Desktop_Qt_6_9_1-Debug/pt_chat_server)
+set(__QT_DEPLOY_TARGET_pt_chat_server_TYPE EXECUTABLE)
+set(__QT_DEPLOY_TARGET_pt_chat_server_ui_FILE /home/aiot116/untitled2/build/Desktop_Qt_6_9_1-Debug/pt_chat_server_ui)
+set(__QT_DEPLOY_TARGET_pt_chat_server_ui_TYPE EXECUTABLE)
